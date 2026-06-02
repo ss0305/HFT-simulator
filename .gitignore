@@ -1,0 +1,26 @@
+# Build output
+build/
+cmake-build-*/
+out/
+
+# Compiled artifacts
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
